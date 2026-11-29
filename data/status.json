@@ -12,8 +12,8 @@
   "category": "Traditional asset management / fundamental equities",
   "ats": "workday",
   "careers_url": "https://wellington.wd5.myworkdayjobs.com/External",
-  "jobs": 0,
-  "status": "error: RuntimeError: gave up on https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/Campus/jobs"
+  "jobs": 5,
+  "status": "error: RuntimeError: gave up on https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs"
  },
  {
   "company": "Fidelity",
@@ -84,8 +84,8 @@
   "category": "Traditional asset management / fundamental equities",
   "ats": "workday",
   "careers_url": "https://invesco.wd1.myworkdayjobs.com/IVZ",
-  "jobs": 2,
-  "status": "error: RuntimeError: gave up on https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZearlycareers/jobs"
  },
  {
   "company": "Lazard Asset Management",
@@ -324,7 +324,7 @@
   "category": "Fixed income / credit",
   "ats": "workday",
   "careers_url": "https://pinebridge.wd5.myworkdayjobs.com/PineBridge_Career_Site",
-  "jobs": 0,
+  "jobs": 15,
   "status": "error: RuntimeError: gave up on https://pinebridge.wd5.myworkdayjobs.com/wday/cxs/pinebridge/PineBridge_Campus_Site/jobs"
  },
  {
@@ -1404,8 +1404,8 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://pjtpartners.wd1.myworkdayjobs.com/Careers",
-  "jobs": 11,
-  "status": "error: RuntimeError: gave up on https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Students/jobs"
  },
  {
   "company": "Centerview",
@@ -1436,8 +1436,8 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers",
-  "jobs": 4,
-  "status": "error: RuntimeError: gave up on https://guggenheim.wd1.myworkdayjobs.com/wday/cxs/guggenheim/Guggenheim_Careers/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://guggenheim.wd1.myworkdayjobs.com/wday/cxs/guggenheim/Guggenheim_Careers_Campus/jobs"
  },
  {
   "company": "Rothschild & Co",
@@ -1676,24 +1676,24 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers",
-  "jobs": 14,
-  "status": "error: RuntimeError: gave up on https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Campus_Careers/jobs"
  },
  {
   "company": "Carlyle",
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle",
-  "jobs": 60,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/Carlyle/jobs"
  },
  {
   "company": "Oaktree",
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://oaktree.wd1.myworkdayjobs.com/Oaktree",
-  "jobs": 54,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/Oaktree/jobs"
  },
  {
   "company": "Brookfield",
@@ -1748,8 +1748,8 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://antares.wd5.myworkdayjobs.com/antares",
-  "jobs": 17,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://antares.wd5.myworkdayjobs.com/wday/cxs/antares/antares/jobs"
  },
  {
   "company": "Cerberus",
@@ -2396,8 +2396,8 @@
   "category": "Exchanges / trading platforms / financial infrastructure",
   "ats": "workday",
   "careers_url": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE",
-  "jobs": 108,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://cboe.wd1.myworkdayjobs.com/wday/cxs/cboe/External_Career_CBOE/jobs"
  },
  {
   "company": "Nasdaq",
@@ -2612,7 +2612,7 @@
   "category": "Exchanges / trading platforms / financial infrastructure",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/riskified",
-  "jobs": 46,
+  "jobs": 45,
   "status": "ok"
  },
  {
@@ -2780,8 +2780,8 @@
   "category": "Custody / wealth management / insurance investing",
   "ats": "workday",
   "careers_url": "https://brownadvisory.wd1.myworkdayjobs.com/Brown",
-  "jobs": 26,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://brownadvisory.wd1.myworkdayjobs.com/wday/cxs/brownadvisory/Brown/jobs"
  },
  {
   "company": "Fiduciary Trust International",
@@ -2868,8 +2868,8 @@
   "category": "Endowments / foundations / pensions / sovereign wealth",
   "ats": "workday",
   "careers_url": "https://fordfoundation.wd1.myworkdayjobs.com/FordFoundationCareerPage",
-  "jobs": 7,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://fordfoundation.wd1.myworkdayjobs.com/wday/cxs/fordfoundation/FordFoundationCareerPage/jobs"
  },
  {
   "company": "Rockefeller Foundation",
