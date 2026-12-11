@@ -100,7 +100,7 @@
   "category": "Traditional asset management / fundamental equities",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/artisanpartners",
-  "jobs": 15,
+  "jobs": 16,
   "status": "ok"
  },
  {
@@ -116,7 +116,7 @@
   "category": "Traditional asset management / fundamental equities",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/baroncapital",
-  "jobs": 7,
+  "jobs": 6,
   "status": "ok"
  },
  {
@@ -324,8 +324,8 @@
   "category": "Fixed income / credit",
   "ats": "workday",
   "careers_url": "https://pinebridge.wd5.myworkdayjobs.com/PineBridge_Career_Site",
-  "jobs": 21,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://pinebridge.wd5.myworkdayjobs.com/wday/cxs/pinebridge/PineBridge_Campus_Site/jobs"
  },
  {
   "company": "Shenkman Capital",
@@ -357,7 +357,7 @@
   "ats": "workday",
   "careers_url": "https://goldentree.wd5.myworkdayjobs.com/GoldenTree",
   "jobs": 0,
-  "status": "ok"
+  "status": "error: RuntimeError: gave up on https://goldentree.wd5.myworkdayjobs.com/wday/cxs/goldentree/GoldenTree/jobs"
  },
  {
   "company": "Beach Point Capital",
@@ -564,7 +564,7 @@
   "category": "Hedge funds / multi-strategy / event-driven",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/point72",
-  "jobs": 200,
+  "jobs": 199,
   "status": "ok"
  },
  {
@@ -892,7 +892,7 @@
   "category": "Hedge funds / macro / systematic / quantitative",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/bridgewater89",
-  "jobs": 16,
+  "jobs": 18,
   "status": "ok"
  },
  {
@@ -900,7 +900,7 @@
   "category": "Hedge funds / macro / systematic / quantitative",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/mangroup",
-  "jobs": 58,
+  "jobs": 55,
   "status": "ok"
  },
  {
@@ -908,7 +908,7 @@
   "category": "Hedge funds / macro / systematic / quantitative",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/aqr",
-  "jobs": 53,
+  "jobs": 55,
   "status": "ok"
  },
  {
@@ -996,7 +996,7 @@
   "category": "Hedge funds / macro / systematic / quantitative",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/worldquant",
-  "jobs": 81,
+  "jobs": 80,
   "status": "ok"
  },
  {
@@ -1132,7 +1132,7 @@
   "category": "Proprietary trading / market making",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/optiverus",
-  "jobs": 137,
+  "jobs": 136,
   "status": "ok"
  },
  {
@@ -1148,7 +1148,7 @@
   "category": "Proprietary trading / market making",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/drweng",
-  "jobs": 144,
+  "jobs": 143,
   "status": "ok"
  },
  {
@@ -1164,7 +1164,7 @@
   "category": "Proprietary trading / market making",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/wehrtyou",
-  "jobs": 84,
+  "jobs": 83,
   "status": "ok"
  },
  {
@@ -1172,7 +1172,7 @@
   "category": "Proprietary trading / market making",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/towerresearchcapital",
-  "jobs": 90,
+  "jobs": 89,
   "status": "ok"
  },
  {
@@ -1180,7 +1180,7 @@
   "category": "Proprietary trading / market making",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/virtu",
-  "jobs": 43,
+  "jobs": 40,
   "status": "ok"
  },
  {
@@ -1188,7 +1188,7 @@
   "category": "Proprietary trading / market making",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/flowtraders",
-  "jobs": 45,
+  "jobs": 41,
   "status": "ok"
  },
  {
@@ -1396,16 +1396,16 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires",
-  "jobs": 22,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/University-Hires/jobs"
  },
  {
   "company": "PJT Partners",
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://pjtpartners.wd1.myworkdayjobs.com/Careers",
-  "jobs": 10,
-  "status": "error: RuntimeError: gave up on https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Students/jobs"
  },
  {
   "company": "Centerview",
@@ -1428,8 +1428,8 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://hl.wd1.myworkdayjobs.com/Lateral",
-  "jobs": 23,
-  "status": "error: RuntimeError: gave up on https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Campus/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Corporate/jobs"
  },
  {
   "company": "Guggenheim Securities",
@@ -1452,7 +1452,7 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/williamblair",
-  "jobs": 54,
+  "jobs": 56,
   "status": "ok"
  },
  {
@@ -1476,7 +1476,7 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers",
-  "jobs": 57,
+  "jobs": 56,
   "status": "ok"
  },
  {
@@ -1484,8 +1484,8 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers",
-  "jobs": 0,
-  "status": "error: RuntimeError: gave up on https://raymondjames.wd1.myworkdayjobs.com/wday/cxs/raymondjames/RaymondJamesEarlyCareers/jobs"
+  "jobs": 2,
+  "status": "error: RuntimeError: gave up on https://raymondjames.wd1.myworkdayjobs.com/wday/cxs/raymondjames/RaymondJamesCareers/jobs"
  },
  {
   "company": "Oppenheimer",
@@ -1508,7 +1508,7 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/lincolninternational",
-  "jobs": 41,
+  "jobs": 42,
   "status": "ok"
  },
  {
@@ -1740,8 +1740,8 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://golubcapital.wd501.myworkdayjobs.com/Golub_Capital_Careers",
-  "jobs": 0,
-  "status": "error: RuntimeError: gave up on https://golubcapital.wd501.myworkdayjobs.com/wday/cxs/golubcapital/Golub_Capital_Careers/jobs"
+  "jobs": 29,
+  "status": "ok"
  },
  {
   "company": "Antares Capital",
@@ -1764,8 +1764,8 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://fortress.wd503.myworkdayjobs.com/Careers",
-  "jobs": 0,
-  "status": "error: RuntimeError: gave up on https://fortress.wd503.myworkdayjobs.com/wday/cxs/fortress/Careers/jobs"
+  "jobs": 9,
+  "status": "ok"
  },
  {
   "company": "Bain Capital",
@@ -1812,7 +1812,7 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://hamiltonlane.wd108.myworkdayjobs.com/Search",
-  "jobs": 48,
+  "jobs": 50,
   "status": "ok"
  },
  {
@@ -2092,7 +2092,7 @@
   "category": "Institutional allocators / OCIO / investment consulting",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/icapitalnetwork",
-  "jobs": 230,
+  "jobs": 227,
   "status": "ok"
  },
  {
@@ -2156,7 +2156,7 @@
   "category": "Institutional allocators / OCIO / investment consulting",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/gcmgrosvenor",
-  "jobs": 17,
+  "jobs": 9,
   "status": "ok"
  },
  {
@@ -2164,7 +2164,7 @@
   "category": "Institutional allocators / OCIO / investment consulting",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/futurestandard",
-  "jobs": 8,
+  "jobs": 9,
   "status": "ok"
  },
  {
@@ -2364,7 +2364,7 @@
   "category": "Independent investment research",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/alphasights",
-  "jobs": 67,
+  "jobs": 68,
   "status": "ok"
  },
  {
@@ -2372,7 +2372,7 @@
   "category": "Independent investment research",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/guidepoint",
-  "jobs": 110,
+  "jobs": 109,
   "status": "ok"
  },
  {
@@ -2404,8 +2404,8 @@
   "category": "Exchanges / trading platforms / financial infrastructure",
   "ats": "workday",
   "careers_url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
-  "jobs": 1,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs"
  },
  {
   "company": "ICE",
@@ -2452,7 +2452,7 @@
   "category": "Exchanges / trading platforms / financial infrastructure",
   "ats": "workday",
   "careers_url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers",
-  "jobs": 120,
+  "jobs": 121,
   "status": "ok"
  },
  {
@@ -2620,7 +2620,7 @@
   "category": "Exchanges / trading platforms / financial infrastructure",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/carta",
-  "jobs": 68,
+  "jobs": 67,
   "status": "ok"
  },
  {
@@ -2628,7 +2628,7 @@
   "category": "Exchanges / trading platforms / financial infrastructure",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/addepar1",
-  "jobs": 114,
+  "jobs": 108,
   "status": "ok"
  },
  {
@@ -2692,7 +2692,7 @@
   "category": "Custody / wealth management / insurance investing",
   "ats": "greenhouse",
   "careers_url": "https://job-boards.greenhouse.io/pathstone",
-  "jobs": 26,
+  "jobs": 27,
   "status": "ok"
  },
  {
@@ -2948,7 +2948,7 @@
   "category": "Endowments / foundations / pensions / sovereign wealth",
   "ats": "workday",
   "careers_url": "https://cppib.wd10.myworkdayjobs.com/cppinvestments",
-  "jobs": 35,
+  "jobs": 37,
   "status": "ok"
  }
 ]
