@@ -84,8 +84,8 @@
   "category": "Traditional asset management / fundamental equities",
   "ats": "workday",
   "careers_url": "https://invesco.wd1.myworkdayjobs.com/IVZ",
-  "jobs": 3,
-  "status": "error: RuntimeError: gave up on https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZearlycareers/jobs"
  },
  {
   "company": "Lazard Asset Management",
@@ -357,7 +357,7 @@
   "ats": "workday",
   "careers_url": "https://goldentree.wd5.myworkdayjobs.com/GoldenTree",
   "jobs": 0,
-  "status": "error: RuntimeError: gave up on https://goldentree.wd5.myworkdayjobs.com/wday/cxs/goldentree/GoldenTree/jobs"
+  "status": "ok"
  },
  {
   "company": "Beach Point Capital",
@@ -1404,8 +1404,8 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://pjtpartners.wd1.myworkdayjobs.com/Careers",
-  "jobs": 16,
-  "status": "error: RuntimeError: gave up on https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Students/jobs"
  },
  {
   "company": "Centerview",
@@ -1428,16 +1428,16 @@
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://hl.wd1.myworkdayjobs.com/Lateral",
-  "jobs": 51,
-  "status": "error: RuntimeError: gave up on https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Lateral/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Corporate/jobs"
  },
  {
   "company": "Guggenheim Securities",
   "category": "Investment banking / institutional brokerage",
   "ats": "workday",
   "careers_url": "https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers",
-  "jobs": 14,
-  "status": "error: RuntimeError: gave up on https://guggenheim.wd1.myworkdayjobs.com/wday/cxs/guggenheim/Guggenheim_Careers/jobs"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://guggenheim.wd1.myworkdayjobs.com/wday/cxs/guggenheim/Guggenheim_Careers_Campus/jobs"
  },
  {
   "company": "Rothschild & Co",
@@ -1684,8 +1684,8 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://carlyle.wd1.myworkdayjobs.com/Carlyle",
-  "jobs": 55,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://carlyle.wd1.myworkdayjobs.com/wday/cxs/carlyle/Carlyle/jobs"
  },
  {
   "company": "Oaktree",
@@ -1693,7 +1693,7 @@
   "ats": "workday",
   "careers_url": "https://oaktree.wd1.myworkdayjobs.com/Oaktree",
   "jobs": 0,
-  "status": "ok"
+  "status": "error: RuntimeError: gave up on https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/Oaktree/jobs"
  },
  {
   "company": "Brookfield",
@@ -1716,8 +1716,8 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://sixthstreet.wd1.myworkdayjobs.com/sixthstreetcareers",
-  "jobs": 28,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://sixthstreet.wd1.myworkdayjobs.com/wday/cxs/sixthstreet/sixthstreetcareers/jobs"
  },
  {
   "company": "Blue Owl",
@@ -1756,8 +1756,8 @@
   "category": "Private equity / private credit / alternatives",
   "ats": "workday",
   "careers_url": "https://cerberus.wd1.myworkdayjobs.com/CerberusCareers",
-  "jobs": 3,
-  "status": "ok"
+  "jobs": 0,
+  "status": "error: RuntimeError: gave up on https://cerberus.wd1.myworkdayjobs.com/wday/cxs/cerberus/CerberusCareers/jobs"
  },
  {
   "company": "Fortress",
@@ -2213,7 +2213,7 @@
   "ats": "workday",
   "careers_url": "https://baird.wd1.myworkdayjobs.com/Baird_Strategas",
   "jobs": 0,
-  "status": "ok"
+  "status": "error: RuntimeError: gave up on https://baird.wd1.myworkdayjobs.com/wday/cxs/baird/Baird_Strategas/jobs"
  },
  {
   "company": "BCA Research",
@@ -2404,8 +2404,8 @@
   "category": "Exchanges / trading platforms / financial infrastructure",
   "ats": "workday",
   "careers_url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
-  "jobs": 0,
-  "status": "error: RuntimeError: gave up on https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs"
+  "jobs": 3,
+  "status": "ok"
  },
  {
   "company": "ICE",
